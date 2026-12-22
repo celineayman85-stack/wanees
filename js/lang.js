@@ -16,7 +16,7 @@ function translate() {
   for (const a of ATTR) for (const e of document.querySelectorAll(`[${a}]`)) { const o = e.getAttribute(a), v = say(o); if (v !== o) e.setAttribute(a, v); }
 }
 const btn = document.getElementById('lang');
-function button() { btn.lastElementChild.textContent = ar ? 'English' : 'عربي'; btn.lang = ar ? 'en' : 'ar'; btn.setAttribute('aria-label', ar ? 'Switch to English' : 'حوّل للعربي'); btn.title = btn.getAttribute('aria-label'); }
+function button() { btn.lastElementChild.textContent = ar ? 'English' : 'العربية'; btn.lang = ar ? 'en' : 'ar'; btn.setAttribute('aria-label', ar ? 'Switch to English' : 'التبديل إلى العربية'); btn.title = btn.getAttribute('aria-label'); }
 function apply() { root.lang = ar ? 'ar' : 'en'; root.dir = ar ? 'rtl' : 'ltr'; if (AR) translate(); button(); }
 
 if (ar) { try { await load(); } catch { ar = false; } }
