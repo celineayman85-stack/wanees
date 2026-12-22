@@ -137,8 +137,8 @@ function label() {
 /* ---------- WANEES talks back ---------- */
 const LINES = {
   hello: ['أهلاً! عامل إيه النهارده؟', 'Hi! How are you today?'],
-  wave: ['أهلاً! أنا ونيس', 'Hi! I’m Wanees'], five: ['هاي فايف!', 'High five!'], dance: ['يلا نرقص!', 'Let’s dance!'], tickle: ['هههه! بتزغزغني', 'Hehe, that tickles!'],
-  spin: ['شايف؟ لفّيت!', 'See? I did a spin!'], love: ['قلبي مبسوط', 'My heart is happy'], boop: ['أوبّا! شوفتك', 'Oops! I see you'], whee: ['ووووه! تاني!', 'Wheee! Again!'],
+  wave: ['أهلاً! أنا ونيس', 'Hi! I’m Wanees'], five: ['هاي فايف!', 'High five!'], dance: ['يلا نرقص!', 'Let’s dance!'], tickle: ['هههه! دي بتزغزغ!', 'Hehe, that tickles!'],
+  spin: ['شفت؟ لفّيت!', 'See? I did a spin!'], love: ['قلبي مبسوط', 'My heart is happy'], boop: ['أوبا! شفتك', 'Oops! I see you'], whee: ['ووووه! تاني!', 'Wheee! Again!'],
 };
 const bubble = $('#bubble'); let bubbleT = 0, talking = false;
 const hush = () => { if (talking) { talking = false; bubble.classList.remove('on'); } };
@@ -146,7 +146,7 @@ function say(k) {
   const l = LINES[k]; if (!l) return; bubble.children[0].textContent = l[isAr() ? 0 : 1];
   bubble.classList.remove('on'); void bubble.offsetWidth; bubble.classList.add('on'); talking = true; placeBubble(); clearTimeout(bubbleT); bubbleT = setTimeout(hush, 2600);
 }
-function placeLobe() { if (box.ai && mind >= 0 && $('#lobe').classList.contains('on')) { const [x, y] = scene.lobeAt(mind), e = $('#lobe'); e.style.transform = `translate(${(x - e.offsetWidth / 2).toFixed(1)}px,${(y - 62).toFixed(1)}px)`; } }
+function placeLobe() { if (box.ai && mind >= 0 && $('#lobe').classList.contains('on')) { const [x, y] = scene.lobeAt(mind), e = $('#lobe'); e.style.transform = `translate(${(x - e.offsetWidth / 2).toFixed(1)}px,${Math.max(80, y - 62).toFixed(1)}px)`; } }
 function placeBubble() {
   if (!talking) return; const ar = isAr(), [hx, y] = scene.at('head', ar ? -.5 : .5, 1, 0), w = bubble.offsetWidth, h = bubble.offsetHeight, x = ar ? hx - w : hx;
   bubble.style.translate = `${Math.max(12, Math.min(innerWidth - w - 12, x)).toFixed(1)}px ${Math.max(74, y - h + 14).toFixed(1)}px`;
@@ -174,18 +174,18 @@ document.readyState === 'complete' ? later() : addEventListener('load', later);
 const FEEL = {
   happy: { n: 'Happy', r: 'happy', s: ['Bright and quick', 'Big smile', 'Bouncing'], v: [.8, 9, 1], m: 1, o: 1, w: .1, arm: 1, h: 1, b: ['الله! شكلك مبسوط أوي. احكيلي!', 'Wow, you look so happy. Tell me!'] },
   sad: { n: 'Sad', r: 'sad', s: ['Quiet and slow', 'Looking down', 'Very still'], v: [.22, 3, .5], m: -.8, o: .55, w: -.8, arm: -1, h: 0, b: ['أنا جنبك. تحب تحكيلي؟', 'I’m right here. Want to tell me?'] },
-  angry: { n: 'Angry', r: 'much', s: ['Sharp and tense', 'Tight frown', 'Clenched arms'], v: [1, 15, 2], m: -.6, o: .8, w: 1, arm: .15, h: .25, b: ['حقك تتضايق. تعالى ناخد نفس سوا.', 'It’s okay to be angry. Let’s breathe together.'] },
-  scared: { n: 'Scared', r: 'fine', s: ['Shaky', 'Wide eyes', 'Pulled in close'], v: [.4, 19, .8], m: -.25, o: 1.45, w: -.5, arm: .45, h: .1, b: ['متخافش، أنا معاك.', 'Don’t worry, I’m with you.'] },
+  angry: { n: 'Angry', r: 'much', s: ['Sharp and tense', 'Tight frown', 'Clenched arms'], v: [1, 15, 2], m: -.6, o: .8, w: 1, arm: .15, h: .25, b: ['من حقك تتضايق. تعالى ناخد نفس سوا.', 'It’s okay to be angry. Let’s breathe together.'] },
+  scared: { n: 'Scared', r: 'fine', s: ['Shaky', 'Wide eyes', 'Pulled in close'], v: [.4, 19, .8], m: -.25, o: 1.45, w: -.5, arm: .45, h: .1, b: ['ماتخافش، أنا معاك.', 'Don’t worry, I’m with you.'] },
   hidden: { n: 'Not really fine', r: 'fine', chip: 'Says “I’m fine”', s: ['Says fine, sounds flat', 'No smile', 'Turned away'], v: [.18, 4, .4], m: -.3, o: .7, w: -.3, arm: -.8, h: 0, b: ['ماشي. لو حابب تتكلم، أنا هنا.', 'Okay. If you feel like talking, I’m here.'] },
 };
 const F = '<circle cx="24" cy="24" r="18"/>', eyes = '<path d="M17 20v2M31 20v2"/>';
 const ICONS = [
   ['Happy', F + eyes + '<path d="M15 28c4 7 14 7 18 0"/>', 'happy', 'يا سلام! أنا كمان مبسوط معاك.', 'Yay! I’m happy with you.'],
   ['Sad', F + eyes + '<path d="M16 33c4-6 12-6 16 0"/>', 'sad', 'أنا جنبك. مش لازم نتكلم.', 'I’m right here. We don’t have to talk.'],
-  ['Angry', F + '<path d="M14 17l6 3M34 17l-6 3M17 23v1M31 23v1M17 33h14"/>', 'much', 'حقك تتضايق. تعالى ناخد نفس سوا.', 'It’s okay to be angry. Let’s breathe together.'],
-  ['Scared', F + '<circle cx="17" cy="21" r="2.6"/><circle cx="31" cy="21" r="2.6"/><ellipse cx="24" cy="32" rx="4" ry="4.6"/>', 'fine', 'متخافش، أنا معاك.', 'Don’t worry, I’m with you.'],
+  ['Angry', F + '<path d="M14 17l6 3M34 17l-6 3M17 23v1M31 23v1M17 33h14"/>', 'much', 'من حقك تتضايق. تعالى ناخد نفس سوا.', 'It’s okay to be angry. Let’s breathe together.'],
+  ['Scared', F + '<circle cx="17" cy="21" r="2.6"/><circle cx="31" cy="21" r="2.6"/><ellipse cx="24" cy="32" rx="4" ry="4.6"/>', 'fine', 'ماتخافش، أنا معاك.', 'Don’t worry, I’m with you.'],
   ['Tired', F + '<path d="M14 21c2 2 5 2 7 0M27 21c2 2 5 2 7 0M20 32h8"/>', 'much', 'ماشي، نرتاح شوية.', 'Okay, let’s rest for a bit.'],
-  ['Too much', '<path d="M24 24c0-3 5-3 5 1s-8 5-9-1 6-10 12-6 4 16-6 17S9 30 11 20 26 6 35 11"/>', 'much', 'فاهمك. تعالى ناخد نفس بهدوء.', 'I understand. Let’s take a slow breath.'],
+  ['Too much', '<path d="M24 24c0-3 5-3 5 1s-8 5-9-1 6-10 12-6 4 16-6 17S9 30 11 20 26 6 35 11"/>', 'much', 'فاهمك. تعالى ناخد نفس بالراحة.', 'I understand. Let’s take a slow breath.'],
   ['It hurts', '<rect x="5" y="17" width="38" height="14" rx="7" transform="rotate(-35 24 24)"/><path d="M21 22l1 1M26 25l1 1M22 27h.01M25 21h.01"/>', 'sad', 'سلامتك! تعالى نقول لحد كبير.', 'Oh no! Let’s tell a grown-up.'],
   ['I need a break', F + '<path d="M19 17v14M29 17v14"/>', 'calm', 'ماشي، خد وقتك. أنا مستنيك.', 'Okay, take your time. I’ll wait for you.'],
 ];
@@ -204,7 +204,7 @@ function show(animate) {
   $$('#scan span').forEach((e, i) => e.textContent = T(f.s[i]));
   $('#rLab').textContent = tap ? T('The child says') : g ? (game.n ? (isAr() ? `نتيجتك ${game.right} من ${game.n}` : `Your score ${game.right} of ${game.n}`) : T('Your turn')) : T('WANEES reads');
   $('#rMood').textContent = T(tap ? ICONS[icon][0] : g ? (game.done ? (game.done === game.now ? 'You got it' : FEEL[game.now].n) : '?') : f.n);
-  reply(tap ? [ICONS[icon][3], ICONS[icon][4]] : g ? (game.done ? (game.done === game.now ? ['برافو! قلبك بيفهم.', 'Well done! You read it like I do.'] : ['قريب! بص على الوش والجسم كمان.', 'Close! Look at the face and body too.']) : ['خد وقتك.', 'Take your time.']) : f.b);
+  reply(tap ? [ICONS[icon][3], ICONS[icon][4]] : g ? (game.done ? (game.done === game.now ? ['برافو! فهمتها زيي بالظبط.', 'Well done! You read it like I do.'] : ['قربت! بص على الوش والجسم كمان.', 'Close! Look at the face and body too.']) : ['خد وقتك.', 'Take your time.']) : f.b);
   if (animate) { for (const e of [$('.say'), $('.tag2')]) { e.classList.remove('pop'); void e.offsetWidth; e.classList.add('pop'); } t0 = performance.now(); }
   scene?.mood(seen ? robotMood() : null); paint(performance.now());
 }
@@ -296,10 +296,11 @@ form.onsubmit = async ev => {
     form.hidden = true; done.hidden = false; done.focus(); try { sessionStorage.removeItem('wanees-form'); } catch {}
     scene?.do('love');
   };
-  const msg = isAr() ? `أهلاً، أود حجز عرض لونيس.\nالاسم: ${d.name}\nالتواصل: ${d.contact}\nأنا: ${T(d.role)}` : `Hello, I'd like to book a WANEES demo.\nName: ${d.name}\nContact: ${d.contact}\nI am a: ${d.role}`;
+  const msg = isAr() ? `أهلاً، ممكن أحجز تجربة مع ونيس؟\nالاسم: ${d.name}\nالإيميل أو الموبايل: ${d.contact}\nأنا: ${T(d.role)}` : `Hello, I'd like to book a WANEES demo.\nName: ${d.name}\nContact: ${d.contact}\nI am a: ${d.role}`;
   if (d.website) return show('Thank you', 'We have your request.');
   if (!CFG.form) return show('Your message is ready', 'Online booking isn’t connected yet. Copy this and send it to anyone on the team.', msg);
   btn.textContent = T('Booking…');
+  if (CFG.form !== 'netlify') { data.delete('form-name'); data.delete('website'); data.set('_subject', `WANEES demo request from ${d.name.trim()}`); if (/^\S+@\S+\.\S{2,}$/.test(d.contact.trim())) data.set('email', d.contact.trim()); }   // so pressing Reply in your inbox goes to the visitor
   try {
     const r = CFG.form === 'netlify'
       ? await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(data).toString() })
