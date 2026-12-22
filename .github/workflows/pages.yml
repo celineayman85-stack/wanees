@@ -29,7 +29,8 @@ jobs:
         env:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
           # optional: add these in Settings, Secrets and variables, Actions, Variables
-          FORM_ENDPOINT: ${{ vars.FORM_ENDPOINT }}
+          # where booking requests go. A Formspree address is public by design, so it is safe here
+          FORM_ENDPOINT: ${{ vars.FORM_ENDPOINT || 'https://formspree.io/f/xrpkoppr' }}
           CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
           GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID }}
           META_PIXEL_ID: ${{ vars.META_PIXEL_ID }}

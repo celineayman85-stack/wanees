@@ -43,7 +43,7 @@ Follow the "WANEES launch guide" document. In short: put this folder on GitHub, 
 1. Make a new public repository on GitHub and upload everything in this folder, including the hidden `.github` folder.
 2. In the repository: Settings, Pages, Source: choose "GitHub Actions".
 3. Open the Actions tab and run "Website" once. After that it updates by itself on every change to `main`.
-4. For the booking form, make a free form at formspree.io, then add its address as a variable called `FORM_ENDPOINT` (Settings, Secrets and variables, Actions, Variables).
+4. Booking requests go to the Formspree form set as `FORM_ENDPOINT` in `.github/workflows/pages.yml`. To send them somewhere else, change that line.
 
 If `.github` did not upload, choose "Deploy from a branch", `main`, `/ (root)` instead. Everything on the page still works, but there is no separate Arabic address, sitemap or form.
 
