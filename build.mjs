@@ -1,7 +1,8 @@
 // Prepares the website for hosting. Netlify and Vercel run this for you: node build.mjs
 // It copies the site into dist/, fills in your address and tracking IDs, and writes sitemap.xml and robots.txt.
 import AR from './js/ar.js';
-import { cpSync, rmSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, rmSync, mkdirSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 const env = n => (process.env[n] || '').trim();
 const must = (n, v, re) => { if (v && !re.test(v)) { console.error(`${n} looks wrong: "${v}"`); process.exit(1); } return v; };
 const esc = s => s.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
@@ -32,6 +33,12 @@ writeFileSync('dist/ar.html', readFileSync('index.html', 'utf8').replace('<!--bu
 if (missing.size) console.warn('Not translated yet (add to js/ar.js):', [...missing]);
 if (site && new URL(site).pathname !== '/') edit('404.html', h => h.replace(/(href|src)="\//g, `$1="${new URL(site).pathname}/`));
 writeFileSync('dist/js/config.js', `window.WANEES = ${JSON.stringify({ ga, pixel, form, pages: 1 })};\n`);
+
+// a version tag on every script and style, so a browser never mixes old saved files with a new page
+const code = ['js', 'vendor', 'css'].flatMap(d => readdirSync('dist/' + d).filter(f => /\.(js|css)$/.test(f)).map(f => d + '/' + f)).sort();
+const v = code.reduce((h, f) => h.update(readFileSync('dist/' + f)), createHash('sha256')).digest('hex').slice(0, 8);
+for (const f of code.filter(f => f.endsWith('.js'))) edit(f, t => t.replace(/(\bfrom\s*|\bimport\s*\(?\s*)(['"])(\.\.?\/[^'"?]+\.js)\2/g, (m, k, q, u) => k + q + u + '?v=' + v + q));
+for (const f of ['index.html', 'ar.html', 'privacy.html', '404.html']) edit(f, t => t.replace(/((?:href|src)=")((?:[^":]*\/)?(?:css|js)\/[^"?]+\.(?:css|js))"/g, (m, k, u) => k + u + '?v=' + v + '"'));
 
 const day = new Date().toISOString().slice(0, 10);
 writeFileSync('dist/robots.txt', live ? `User-agent: *\nAllow: /\n${site ? `\nSitemap: ${site}/sitemap.xml\n` : ''}` : 'User-agent: *\nDisallow: /\n');
