@@ -284,6 +284,9 @@ const check = {
   name: v => v.trim() ? '' : 'Tell us your name so we know who’s coming.',
   contact: v => /^\S+@\S+\.\S{2,}$/.test(v.trim()) || v.replace(/\D/g, '').length >= 8 ? '' : 'Enter an email like name@mail.com, or a phone number.',
 };
+const iso = add => { const d = new Date(); d.setDate(d.getDate() + add); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+form.elements.day.min = iso(1); form.elements.day.max = iso(90);
+check.day = v => !v ? 'Choose a day.' : v < iso(1) || v > iso(90) ? 'Choose a day from tomorrow up to 3 months ahead.' : '';
 for (const n in check) { const f = form.elements[n], e = f.parentNode.querySelector('em'); e.id = f.id + '-e'; f.setAttribute('aria-describedby', e.id); }
 form.onsubmit = async ev => {
   ev.preventDefault(); let bad = null;
@@ -296,19 +299,19 @@ form.onsubmit = async ev => {
     form.hidden = true; done.hidden = false; done.focus(); try { sessionStorage.removeItem('wanees-form'); } catch {}
     scene?.do('love');
   };
-  const msg = isAr() ? `أهلاً، ممكن أحجز تجربة مع ونيس؟\nالاسم: ${d.name}\nالإيميل أو الموبايل: ${d.contact}\nأنا: ${T(d.role)}` : `Hello, I'd like to book a WANEES demo.\nName: ${d.name}\nContact: ${d.contact}\nI am a: ${d.role}`;
+  const msg = isAr() ? `أهلاً، ممكن أحجز تجربة مع ونيس؟\nالاسم: ${d.name}\nالإيميل أو الموبايل: ${d.contact}\nأنا: ${T(d.role)}\nاليوم المناسب: ${d.day}\nالوقت المناسب: ${T(d.time)}` : `Hello, I'd like to book a WANEES demo.\nName: ${d.name}\nContact: ${d.contact}\nI am a: ${d.role}\nPreferred day: ${d.day}\nPreferred time: ${d.time}`;
   if (d.website) return show('Thank you', 'We have your request.');
   if (!CFG.form) return show('Your message is ready', 'Online booking isn’t connected yet. Copy this and send it to anyone on the team.', msg);
-  btn.textContent = T('Booking…');
-  if (CFG.form !== 'netlify') { data.delete('form-name'); data.delete('website'); data.set('_subject', `WANEES demo request from ${d.name.trim()}`); if (/^\S+@\S+\.\S{2,}$/.test(d.contact.trim())) data.set('email', d.contact.trim()); }   // so pressing Reply in your inbox goes to the visitor
+  const send = btn.closest('button'); send.disabled = true; btn.textContent = T('Booking…');
+  if (CFG.form !== 'netlify') { data.delete('form-name'); data.delete('website'); data.set('language', isAr() ? 'Arabic' : 'English'); data.set('_subject', `WANEES demo request from ${d.name.trim()}`); if (/^\S+@\S+\.\S{2,}$/.test(d.contact.trim())) data.set('email', d.contact.trim()); }   // so pressing Reply in your inbox goes to the visitor
   try {
     const r = CFG.form === 'netlify'
       ? await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(data).toString() })
-      : await fetch(CFG.form, { method: 'POST', headers: { Accept: 'application/json' }, body: data });
+      : await fetch(CFG.form, { method: 'POST', headers: { Accept: 'application/json' }, body: data, signal: AbortSignal.timeout(20000) });
     if (!r.ok) throw 0;
-    show(`${T('Thank you')}${isAr() ? '،' : ','} ${d.name.trim().split(' ')[0]}`, 'We have your request and will reply with a time.'); dispatchEvent(new Event('wanees:booked'));
+    show(`${T('Thank you')}${isAr() ? '،' : ','} ${d.name.trim().split(' ')[0]}`, 'We have your request. The time is confirmed once we reply to you.'); dispatchEvent(new Event('wanees:booked'));
   } catch { show('That didn’t go through', 'Your request was not sent. Copy this and send it to anyone on the team.', msg); }
-  btn.textContent = T('Book a demo');
+  send.disabled = false; btn.textContent = T('Book a demo');
 };
 
 /* ---------- when the language changes: keep the reader in the same place, and redraw what JavaScript wrote ---------- */
