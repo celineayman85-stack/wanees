@@ -1,0 +1,41 @@
+# Puts the website on GitHub Pages by itself every time you change the main branch.
+# Turn it on once: repository Settings, Pages, Source: "GitHub Actions".
+name: Website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: pages
+        uses: actions/configure-pages@v5
+      - run: node build.mjs
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+          # optional: add these in Settings, Secrets and variables, Actions, Variables
+          FORM_ENDPOINT: ${{ vars.FORM_ENDPOINT }}
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+          GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID }}
+          META_PIXEL_ID: ${{ vars.META_PIXEL_ID }}
+          GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,97 @@
+// Every Arabic line on the website. Left: the English on the page. Right: the Arabic. Edit the right side freely.
+export default {
+  // page and menu
+  'WANEES: AI robot companion for kids with autism': 'ونيس: روبوت ذكي يرافق أطفال التوحد',
+  'WANEES is an AI robot companion for kids with autism. It listens, reads faces and body language, and answers in Arabic or English. Book a live demo.': 'ونيس روبوت بالذكاء الاصطناعي يرافق أطفال التوحد. يسمع، ويقرأ تعبيرات الوجه ولغة الجسد، ويرد بالعربية أو الإنجليزية. احجز عرضاً حياً.',
+  'A robot friend that listens, reads faces and body language, and answers gently in Arabic or English.': 'صديق روبوت يسمع، ويقرأ الوجه ولغة الجسد، ويرد بلطف بالعربية أو الإنجليزية.',
+  'The WANEES robot, white with blue details, standing in front of its name': 'الروبوت ونيس، أبيض بتفاصيل زرقاء، يقف أمام اسمه',
+  'Skip to content': 'انتقل إلى المحتوى', 'WANEES': 'ونيس', 'Wanees': 'ونيس\u200c', 'WANEES, back to top': 'ونيس، العودة إلى البداية',
+  'Main': 'القائمة الرئيسية', 'Menu': 'القائمة', 'Footer': 'روابط أسفل الصفحة',
+  'Autism': 'التوحد', 'The robot': 'الروبوت', 'Try it': 'جرّبه', 'AI': 'الذكاء الاصطناعي', 'Dashboard': 'لوحة المتابعة', 'Innovation': 'الابتكار', 'Questions': 'أسئلة', 'Privacy': 'الخصوصية',
+  'Calm mode': 'وضع الهدوء', 'Stops the motion on this page': 'يوقف الحركة في هذه الصفحة', 'Book a demo': 'احجز عرضاً',
+
+  // hello
+  'Welcome': 'أهلاً بك', 'Say hello. Tap the robot to play.': 'سلّم عليه. المس الروبوت لتلعب معه.',
+  'Every child deserves to be understood': 'كل طفل يستحق أن نفهمه',
+  'WANEES is an AI robot companion for kids with autism. It listens, sees and understands.': 'ونيس روبوت بالذكاء الاصطناعي يرافق أطفال التوحد. يسمع ويرى ويفهم.',
+  'See how it works': 'شاهد كيف يعمل', 'Always with you': 'دايماً معاك',
+  'Voice, face and body language': 'الصوت والوجه ولغة الجسد', 'Arabic and English': 'العربية والإنجليزية', 'No words needed': 'حتى من غير كلام',
+  'Play with WANEES': 'العب مع ونيس', 'High five': 'هات كفّك', 'Dance': 'ارقص', 'Tickle': 'زغزغه', 'Spin': 'لِف',
+
+  // autism in numbers
+  'Autism in numbers': 'التوحد بالأرقام', 'What autism is, worldwide and in Egypt.': 'ما هو التوحد، في العالم وفي مصر.',
+  'A different way of experiencing the world': 'طريقة مختلفة لرؤية العالم', 'Autism shapes how a person communicates, senses and connects.': 'التوحد يشكّل طريقة الشخص في التواصل والإحساس والتقرب من الآخرين.',
+  'Choose a place': 'اختر مكاناً', 'World': 'العالم', 'Egypt': 'مصر', 'USA': 'أمريكا',
+  '1 in 127': '1 من كل 127', 'people are autistic. That is 61.8 million of us.': 'شخصاً لديه توحد. أي 61.8 مليون إنسان.',
+  '11 in 1,000': '11 من كل 1000', 'children in Egypt have autism. In the survey, boys were about four times as likely as girls.': 'طفل في مصر لديهم توحد. وفي الدراسة، كان أكثر شيوعاً بين الأولاد بنحو أربع مرات.',
+  '1 in 31': '1 من كل 31', 'eight-year-olds have autism, in 16 communities across the United States.': 'طفلاً في سن الثامنة لديه توحد، في 16 منطقة بالولايات المتحدة.',
+  'Out of every 1,000: about 8 people worldwide, 11 children in Egypt, 32 eight-year-olds in United States study areas': 'من كل 1000: نحو 8 أشخاص في العالم، و11 طفلاً في مصر، و32 طفلاً في سن الثامنة في مناطق الدراسة بالولايات المتحدة',
+  'Out of every 1,000': 'من كل 1000', 'Places count in different ways, so compare with care.': 'طرق الحساب تختلف من مكان لآخر، فقارن بحذر. المصادر:',
+  'Drag to spin. Every bright dot is 1 in 127.': 'اسحب لتدير الكرة. كل نقطة مضيئة هي 1 من كل 127.',
+
+  // meet
+  'Meet WANEES': 'تعرّف على ونيس', 'How it reads a child, step by step.': 'كيف يفهم الطفل، خطوة بخطوة.', 'Meet WANEES. The name means companion.': 'تعرّف على ونيس. الاسم معناه رفيق.',
+  'It listens.': 'يسمع.', 'To the words, and how they are said.': 'الكلام، والطريقة التي قيل بها.', 'It sees.': 'يرى.', 'The face and the body language.': 'الوجه ولغة الجسد.',
+  'It understands.': 'يفهم.', 'Every signal, weighed together.': 'كل الإشارات معاً.', 'It answers.': 'يرد.', 'Gently. In Arabic or English.': 'بلطف. بالعربية أو الإنجليزية.',
+
+  // inside
+  'Inside the robot': 'داخل الروبوت', 'Every part and why it is there.': 'كل جزء وسبب وجوده.', 'Take WANEES apart': 'فكّك ونيس', 'Keep scrolling. Tap a part to spin it.': 'واصل التمرير. المس أي جزء ليدور.',
+  'A friendly face': 'وجه ودود', 'Simple, so it’s easy to read.': 'بسيط، ليسهل فهمه.', 'Eyes and ears': 'عيون وآذان', 'Camera and microphone.': 'كاميرا وميكروفون.',
+  'Soft robotic arms': 'أذرع روبوتية لينة', 'One soft piece. Nothing hard to bump into.': 'قطعة واحدة ناعمة. لا شيء صلب يصطدم به الطفل.', 'Rounded body': 'جسم مستدير', 'No sharp edges anywhere.': 'بلا أي حواف حادة.',
+  'Steady base': 'قاعدة ثابتة', 'Low, wide and stable.': 'منخفضة وعريضة ومتزنة.', 'The brain': 'العقل', 'A Raspberry Pi 5, on board.': 'جهاز Raspberry Pi 5 بداخله.',
+
+  // watch it think
+  'Try it yourself': 'جرّب بنفسك', 'Watch WANEES analyze a feeling, or play.': 'شاهد ونيس يحلل شعوراً، أو العب.', 'Watch it think': 'شاهده وهو يفكر',
+  'Choose what to try': 'اختر ما تجربه', 'Analyze': 'تحليل', 'Tap an icon': 'اختر رمزاً', 'Guess the feeling': 'خمّن الشعور', 'Choose a feeling': 'اختر شعوراً', 'Choose an icon': 'اختر رمزاً من الرموز',
+  'Pick a feeling. WANEES reads three signals at once.': 'اختر شعوراً. ونيس يقرأ ثلاث إشارات في وقت واحد.', 'No words needed. The child’s choice is the answer.': 'من غير كلام. اختيار الطفل هو الإجابة.', 'Your turn. Read the signals. What is this child feeling?': 'دورك. اقرأ الإشارات. بماذا يشعر هذا الطفل؟',
+  'Voice': 'الصوت', 'Face': 'الوجه', 'Body': 'الجسد', 'WANEES reads': 'ونيس يقرأ', 'The child says': 'الطفل يقول', 'Your turn': 'دورك', 'You got it': 'صح!', 'Next one': 'التالي',
+  'Example signals and replies, to show how WANEES works.': 'إشارات وردود للتوضيح، لتعرف كيف يعمل ونيس.',
+  'Happy': 'فرحان', 'Sad': 'زعلان', 'Angry': 'متضايق', 'Scared': 'خايف', 'Not really fine': 'مش كويس فعلاً', 'Says “I’m fine”': 'بيقول «أنا كويس»', 'Tired': 'تعبان', 'Too much': 'كل حاجة كتير', 'It hurts': 'حاجة بتوجعني', 'I need a break': 'محتاج أرتاح',
+  'Bright and quick': 'عالٍ وسريع', 'Big smile': 'ابتسامة كبيرة', 'Bouncing': 'يقفز', 'Quiet and slow': 'هادئ وبطيء', 'Looking down': 'ينظر لأسفل', 'Very still': 'ساكن جداً', 'Sharp and tense': 'حاد ومتوتر', 'Tight frown': 'عبوس شديد', 'Clenched arms': 'ذراعان مشدودتان', 'Shaky': 'مرتعش', 'Wide eyes': 'عينان متسعتان', 'Pulled in close': 'منكمش', 'Says fine, sounds flat': 'كلام عادي بصوت باهت', 'No smile': 'بلا ابتسامة', 'Turned away': 'يدير جسده',
+
+  // the intelligence
+  'The intelligence': 'الذكاء', 'Five kinds of AI, working as one.': 'خمسة أنواع من الذكاء الاصطناعي تعمل معاً.', 'Intelligence, with heart': 'ذكاء بقلب', 'Five kinds of AI. One friend.': 'خمسة أنواع من الذكاء الاصطناعي. وصديق واحد.',
+  'Hearing': 'السمع', 'Turns speech into meaning': 'يحوّل الكلام إلى معنى', 'Seeing': 'الرؤية', 'Reads face and body language': 'يقرأ الوجه ولغة الجسد', 'Combining': 'الدمج', 'Weighs every signal together': 'يوازن بين كل الإشارات', 'Reasoning': 'التفكير', 'Chooses the kindest reply': 'يختار ألطف رد', 'Speaking': 'الكلام', 'Says it in Arabic or English': 'يقوله بالعربية أو الإنجليزية',
+  '3.9 s': '3.9 ثانية', 'from a child’s last word to a reply. The first second is silence, on purpose.': 'من آخر كلمة للطفل حتى الرد. أول ثانية صمت، عن قصد.', 'Measured by the team on a Raspberry Pi 5, in Arabic, with voice and face reading.': 'قاسها الفريق على Raspberry Pi 5، بالعربية، مع قراءة الصوت والوجه.',
+
+  // parents
+  'Parent dashboard': 'لوحة الأهل', 'What parents see and control.': 'ما يراه الأهل ويتحكمون فيه.', 'Parents see the whole story': 'الأهل يرون الصورة كاملة', 'Tap a day. Flip a switch. You’re in control.': 'اختر يوماً. غيّر إعداداً. التحكم في يدك.',
+  'Mood': 'المزاج', 'Good days, hard days, and what they share.': 'الأيام الحلوة والصعبة، وما يجمع بينها.', 'Moments': 'اللحظات', 'A short summary after every session.': 'ملخص قصير بعد كل جلسة.', 'Control': 'التحكم', 'You decide what WANEES remembers.': 'أنت تقرر ما يتذكره ونيس.',
+  'This week': 'هذا الأسبوع', 'Sample data': 'بيانات توضيحية', 'Sample chart: mood dips on Monday and is at its best on Thursday': 'رسم توضيحي: المزاج ينخفض يوم الإثنين ويكون في أفضل حالاته يوم الخميس', 'Choose a day': 'اختر يوماً من الأسبوع',
+  'Sun': 'الأحد', 'Mon': 'الإثنين', 'Tue': 'الثلاثاء', 'Wed': 'الأربعاء', 'Thu': 'الخميس', 'Fri': 'الجمعة',
+  'A calm start. They talked about animals for ten minutes.': 'بداية هادئة. تحدثا عن الحيوانات عشر دقائق.', 'A harder day. Everything felt like too much, so they took slow breaths together.': 'يوم أصعب. كان كل شيء كثيراً عليه، فتنفسا معاً بهدوء.', 'Better. They used the icons to say “I need a break”.': 'أفضل. استخدم الرموز ليقول «محتاج أرتاح».', 'Steady. New word of the day: rocket.': 'يوم مستقر. كلمة اليوم الجديدة: صاروخ.', 'The best day this week. Lots of laughing about a game.': 'أفضل يوم هذا الأسبوع. ضحك كثير أثناء لعبة.', 'Happy, then tired. A short session was enough.': 'فرحان، ثم متعب. جلسة قصيرة كانت كافية.',
+  'Remember past sessions': 'تذكّر الجلسات السابقة', 'Allow photos': 'السماح بالصور', 'Photos are off. WANEES still sees and responds.': 'الصور متوقفة. ونيس ما زال يرى ويتفاعل.', 'Photos are on. You can turn them off at any time.': 'الصور مفعّلة. يمكنك إيقافها في أي وقت.', 'WANEES will remember past sessions.': 'سيتذكر ونيس الجلسات السابقة.', 'Each session starts fresh. Nothing is carried over.': 'كل جلسة تبدأ من جديد. لا شيء ينتقل إليها.',
+
+  // the road
+  'The road to innovation': 'الطريق إلى الابتكار', 'What AI could do for people next.': 'ما يمكن أن يقدمه الذكاء الاصطناعي للناس.', 'AI’s greatest potential isn’t speed. It’s understanding people.': 'أعظم ما في الذكاء الاصطناعي ليس السرعة، بل فهم الناس.', 'Scroll to drive': 'مرّر لتنطلق',
+  'Today': 'اليوم', 'Next': 'قريباً', 'Then': 'بعد ذلك', 'Beyond': 'المستقبل',
+  'One child, understood': 'طفل وجد من يفهمه', 'A robot that listens, sees and cares.': 'روبوت يسمع ويرى ويهتم.', 'AI that learns you': 'ذكاء يتعلم منك', 'Every session makes it a better friend.': 'كل جلسة تجعله صديقاً أفضل.',
+  'Every school. Every clinic.': 'كل مدرسة. كل مركز.', 'Helping teachers and therapists reach more children.': 'نساعد المعلمين والأخصائيين على الوصول إلى أطفال أكثر.', 'AI for every mind': 'ذكاء اصطناعي لكل عقل', 'Mental health': 'الصحة النفسية', 'Education': 'التعليم', 'Healthcare': 'الرعاية الصحية', 'Elderly care': 'رعاية كبار السن', 'Accessibility': 'سهولة الوصول',
+  'This is just the start': 'هذه مجرد البداية', 'Technology that doesn’t replace human care. It multiplies it.': 'تكنولوجيا لا تحل محل رعاية البشر، بل تضاعفها.',
+
+  // trust
+  'Trust and safety': 'الثقة والأمان', 'Privacy, research, the team and answers.': 'الخصوصية والأبحاث والفريق والإجابات.', 'Built to be trusted': 'صُمم لتثق به',
+  'Seeing stays on board': 'ما يراه يبقى داخله', 'The live camera picture never leaves the robot.': 'صورة الكاميرا المباشرة لا تغادر الروبوت.', 'Photos start off': 'الصور متوقفة من البداية', 'Only a parent can turn them on.': 'الأهل فقط يمكنهم تفعيلها.', 'Honest about the cloud': 'صراحة بشأن الإنترنت', 'Speech goes online to become text. We say so first.': 'يُرسل الكلام عبر الإنترنت ليتحول إلى نص. ونقول ذلك من البداية.', 'A friend, not a doctor': 'صديق، وليس طبيباً', 'It never diagnoses or replaces therapy.': 'لا يشخّص أبداً ولا يحل محل العلاج.',
+  '30 days': '30 يوماً', 'with a social robot at home improved joint attention for 12 children with autism.': 'مع روبوت اجتماعي في المنزل حسّنت الانتباه المشترك لدى 12 طفلاً من أطفال التوحد.', 'Yale-led study, 2018': 'دراسة بقيادة جامعة ييل، 2018', '. It used a different robot. WANEES hasn’t been through a clinical trial.': '. استخدمت الدراسة روبوتاً آخر. ونيس لم يخضع لتجربة سريرية بعد.',
+  'Six students. One mission.': 'ستة طلاب. هدف واحد.', 'A graduation project at AASTMT, Alexandria, supervised by Dr. Omneya Atallah and Dr. Dalia Sobhy.': 'مشروع تخرج في الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري بالإسكندرية، بإشراف د. أمنية عطا الله ود. داليا صبحي.',
+  'Seif Elmaghraby': 'سيف المغربي', 'Celine Ayman': 'سيلين أيمن', 'Mariam Onsy': 'مريم أنسي', 'Youssef Zohdy': 'يوسف زهدي', 'Mariam Yahia': 'مريم يحيى', 'Jana Wael': 'جنى وائل',
+  'Quick answers': 'إجابات سريعة', 'Does WANEES replace therapy?': 'هل يحل ونيس محل العلاج؟', 'No. It’s a companion. It does not diagnose, prescribe or replace a clinician.': 'لا. هو رفيق. لا يشخّص ولا يصف علاجاً ولا يحل محل المختص.', 'What if my child doesn’t speak?': 'ماذا لو كان طفلي لا يتكلم؟', 'They can tap an icon to show how they feel. WANEES answers that choice directly.': 'يمكنه لمس رمز ليوضح شعوره، ويرد ونيس على اختياره مباشرة.', 'What languages does it speak?': 'ما اللغات التي يتحدثها؟', 'Arabic and English. Its Arabic is Egyptian, the way children speak it at home.': 'العربية والإنجليزية. وعربيته مصرية، كما يتكلمها الأطفال في البيت.', 'Does it record my child?': 'هل يسجّل طفلي؟', 'The live camera picture is read on the robot. Photos stay off unless a parent agrees. Speech is sent to an online service to become text.': 'تُقرأ صورة الكاميرا المباشرة داخل الروبوت. الصور متوقفة ما لم يوافق أحد الوالدين. ويُرسل الكلام إلى خدمة عبر الإنترنت ليتحول إلى نص.', 'What if it gets a feeling wrong?': 'ماذا لو أخطأ في فهم الشعور؟', 'It can happen. Every reading is an estimate, and a child can always tell WANEES directly.': 'قد يحدث ذلك. كل قراءة هي تقدير، ويمكن للطفل دائماً أن يخبر ونيس بنفسه.', 'Can I buy one?': 'هل يمكنني شراؤه؟', 'Not yet. It’s a graduation project, but you can book a live demo.': 'ليس بعد. هو مشروع تخرج، لكن يمكنك حجز عرض حي.',
+
+  // book
+  'Meet WANEES in person.': 'قابل ونيس وجهاً لوجه.', 'Come and say hello': 'تعال وسلّم عليه', 'Meet WANEES in person. It’s free.': 'قابل ونيس وجهاً لوجه. مجاناً.', 'Leave this empty': 'اترك هذا فارغاً', 'Your name': 'اسمك', 'Email or phone': 'البريد الإلكتروني أو الهاتف', 'I am a': 'أنا',
+  'Parent or family member': 'أحد الوالدين أو الأسرة', 'Therapist or specialist': 'معالج أو أخصائي', 'School or autism centre': 'مدرسة أو مركز توحد', 'Professor or examiner': 'أستاذ أو ممتحن', 'Sponsor or partner': 'راعٍ أو شريك',
+  'We use this to reply to you, nothing else. Please don’t send medical details.': 'نستخدم هذا للرد عليك فقط. من فضلك لا ترسل معلومات طبية.',
+  'Tell us your name so we know who’s coming.': 'اكتب اسمك لنعرف من سيأتي.', 'Enter an email like name@mail.com, or a phone number.': 'اكتب بريداً مثل name@mail.com أو رقم هاتف.', 'Booking…': 'جارٍ الحجز…',
+  'Thank you': 'شكراً لك', 'We have your request.': 'وصلنا طلبك.', 'We have your request and will reply with a time.': 'وصلنا طلبك وسنرد عليك بموعد.', 'Your message is ready': 'رسالتك جاهزة', 'Online booking isn’t connected yet. Copy this and send it to anyone on the team.': 'الحجز عبر الموقع غير متصل بعد. انسخ هذه الرسالة وأرسلها إلى أي فرد في الفريق.', 'That didn’t go through': 'لم يتم الإرسال', 'Your request was not sent. Copy this and send it to anyone on the team.': 'لم يصل طلبك. انسخ هذه الرسالة وأرسلها إلى أي شخص في الفريق.', 'Copy message': 'انسخ الرسالة', 'Copied': 'تم النسخ', 'Selected, press copy': 'تم التحديد، اضغط نسخ',
+  'Every child has a world of their own. WANEES is here to be part of it.': 'كل طفل ليه عالمه، وونيس جزء منه.', 'Cookie choices': 'اختيارات ملفات الارتباط', 'WANEES graduation project, AASTMT, Alexandria, Egypt': 'مشروع تخرج ونيس، الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري، الإسكندرية، مصر',
+  'May we count your visit?': 'هل تسمح لنا باحتساب زيارتك؟', 'Google Analytics helps us see how many people visit.': 'يساعدنا Google Analytics على معرفة عدد الزوار.', 'Meta Pixel helps us see if our posts bring people here.': 'يساعدنا Meta Pixel على معرفة هل تجلب منشوراتنا زواراً.', 'The site works the same either way.': 'الموقع يعمل بنفس الشكل في الحالتين.', 'No thanks': 'لا، شكراً', 'Only visits': 'الزيارات فقط', 'Allow both': 'السماح بالاثنين', 'Yes, that’s fine': 'نعم، موافق',
+
+  // privacy page and lost page
+  'Privacy | WANEES': 'الخصوصية | ونيس', 'What the WANEES website collects, why, and how to have it deleted.': 'ما يجمعه موقع ونيس، ولماذا، وكيف تطلب حذفه.', 'Back to WANEES': 'العودة إلى ونيس', 'We collect as little as we can. You can use this whole website without telling us anything.': 'نجمع أقل قدر ممكن. يمكنك استخدام الموقع كله دون أن تخبرنا بأي شيء.',
+  'If you book a demo': 'إذا حجزت عرضاً', 'We receive your name, your email or phone number, and who you are (for example, parent or specialist). We use this only to reply and arrange the demo. It is stored by the service that handles our form, and only the project team can read it.': 'يصلنا اسمك، وبريدك أو رقم هاتفك، وصفتك (مثلاً: ولي أمر أو أخصائي). نستخدم ذلك فقط للرد عليك وترتيب العرض. تُحفظ البيانات لدى الخدمة التي تدير النموذج، ولا يقرؤها إلا فريق المشروع.', 'Please don’t send us medical details or information about your child through the form. We don’t need it.': 'من فضلك لا ترسل معلومات طبية أو معلومات عن طفلك عبر النموذج. لا نحتاج إليها.',
+  'If you agree to visit counting': 'إذا وافقت على احتساب الزيارات', 'Google Analytics tells us how many people visit and which pages they read. If we use Meta Pixel, it tells us whether our social posts bring people here. Neither one loads until you say yes. We never send them your name, your contact details or anything you tap in the “Watch it think” section.': 'يخبرنا Google Analytics بعدد الزوار والصفحات التي يقرؤونها. وإذا استخدمنا Meta Pixel، فهو يخبرنا هل تجلب منشوراتنا زواراً. لا يعمل أي منهما إلا بعد موافقتك. ولا نرسل إليهما أبداً اسمك أو بيانات التواصل أو أي شيء تلمسه في قسم «شاهده وهو يفكر».', 'You can change your mind at any time with “Cookie choices” at the bottom of the home page.': 'يمكنك تغيير رأيك في أي وقت من «اختيارات ملفات الارتباط» أسفل الصفحة الرئيسية.',
+  'What stays on your device': 'ما يبقى على جهازك', 'Whether you turned on Calm mode': 'هل فعّلت وضع الهدوء', 'The language you chose': 'اللغة التي اخترتها', 'Your cookie choice': 'اختيارك لملفات الارتباط', 'A draft of the form while you fill it in, removed when you send it or close the tab': 'مسودة النموذج أثناء كتابته، وتُحذف عند إرساله أو إغلاق الصفحة',
+  'Children': 'الأطفال', 'This website is for adults. We don’t knowingly collect information from children. If you think a child has sent us something, tell us and we will delete it.': 'هذا الموقع للبالغين. لا نجمع معلومات من الأطفال عن علم. إذا ظننت أن طفلاً أرسل إلينا شيئاً، أخبرنا وسنحذفه.', 'The robot itself': 'الروبوت نفسه', 'This page covers the website. Families who meet or test the robot are told separately what it processes, and a parent or guardian is asked for consent first.': 'هذه الصفحة تخص الموقع. الأسر التي تقابل الروبوت أو تجربه نوضح لها على حدة ما يعالجه من بيانات، ونطلب موافقة ولي الأمر أولاً.',
+  'How long we keep it, and your rights': 'مدة الاحتفاظ وحقوقك', 'We delete demo requests within 12 months, or sooner if you ask. You can ask to see, correct or delete what we hold about you.': 'نحذف طلبات العروض خلال 12 شهراً، أو قبل ذلك إذا طلبت. ويمكنك أن تطلب الاطلاع على بياناتك لدينا أو تصحيحها أو حذفها.', 'Contact': 'التواصل', 'Use the': 'استخدم', 'demo form': 'نموذج الحجز', 'and say it is about privacy.': 'واذكر أن الأمر يخص الخصوصية.', 'Email': 'راسلنا على', 'Last updated: 22 December 2026': 'آخر تحديث: 22 ديسمبر 2026',
+  'Page not found | WANEES': 'الصفحة غير موجودة | ونيس', 'This page isn’t here': 'هذه الصفحة غير موجودة', 'The link may be old or mistyped. WANEES is waiting on the home page.': 'ربما الرابط قديم أو به خطأ. ونيس ينتظرك في الصفحة الرئيسية.', 'Go to the home page': 'اذهب إلى الصفحة الرئيسية',
+};
