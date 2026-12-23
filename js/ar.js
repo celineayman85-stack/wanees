@@ -35,7 +35,7 @@ export default {
   'It understands.': 'يفهم.', 'Every signal, weighed together.': 'يربط بين جميع الإشارات.', 'It answers.': 'يجيب.', 'Gently. In Arabic or English.': 'بلطف، بالعربية أو الإنجليزية.',
 
   // inside
-  'Inside the robot': 'داخل الروبوت', 'Every part and why it is there.': 'كل جزء وسبب وجوده.', 'Take WANEES apart': 'اكتشف ونيس من الداخل', 'Keep scrolling. Tap a part to spin it.': 'واصل التمرير. المس أي جزء ليدور.',
+  'Inside the robot': 'داخل الروبوت', 'Every part and why it is there.': 'كل جزء وسبب وجوده.', 'Take WANEES apart': 'تعرّف إلى أجزاء ونيس', 'Keep scrolling. Tap a part to spin it.': 'واصل التمرير. المس أي جزء ليدور.',
   'A friendly face': 'وجه ودود', 'Simple, so it’s easy to read.': 'بسيط، ليسهل فهمه.', 'Eyes and ears': 'عينان وأذنان', 'Camera and microphone.': 'كاميرا وميكروفون.',
   'Soft robotic arms': 'ذراعان آليتان ليّنتان', 'One soft piece. Nothing hard to bump into.': 'قطعة واحدة ليّنة، دون أجزاء صلبة قد يصطدم بها الطفل.', 'Rounded body': 'جسم مستدير', 'No sharp edges anywhere.': 'دون أي حواف حادة.',
   'Steady base': 'قاعدة ثابتة', 'Low, wide and stable.': 'منخفضة وعريضة ومتزنة.', 'The brain': 'العقل', 'A Raspberry Pi 5, on board.': 'جهاز Raspberry Pi 5 في داخله.',
